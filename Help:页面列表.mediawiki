@@ -2,6 +2,7 @@
 * （主）
 * [[Page:Code|Code]]
 ** code
+** i (仅限带参数"s")
 ** hide
 ** quote
 ** url
