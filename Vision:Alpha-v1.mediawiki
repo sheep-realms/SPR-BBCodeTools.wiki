@@ -11,6 +11,20 @@
 * 新增页面：代码：hide([[Page:Code:hide|<code>Code:hide</code>]])
 ** 用于编辑hide代码的第一参数。
 
+===菜单栏===
+* 新增一级菜单：模板
+** 然而并没有什么卵用。
+
 ===操作===
 * 新增编辑器代码按钮拽托操作
 ** 目前可将img拖入url以插入模板：带链接的图片([[Page:Template:img_url|<code>Template:img_url</code>]])。
+
+==更改==
+* 插入图片(img)按钮现在将会使用统一的参数填写方式而不是InputBox。
+
+==修复==
+* 修复了[[Page:Code:hide|页面Code:hide]]与主标签页的切换问题。
+** 其实只是绕开了一个莫名其妙的异常，问题依旧存在。
+
+==未修复==
+* [[Page:Code:hide|页面Code:hide]]中操作栏按钮的功能与显示未完成。
