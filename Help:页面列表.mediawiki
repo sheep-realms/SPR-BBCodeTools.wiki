@@ -11,3 +11,4 @@
 ** format_brush
 * [[Page:Template|Template]]
 ** img_url
+** table_x2
