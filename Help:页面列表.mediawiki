@@ -5,6 +5,7 @@
 ** hide
 ** quote
 ** url
+* [[Page:Mainpage|Mainpage]]
 * [[Page:Special|Special]]
 ** format_brush
 * [[Page:Template|Template]]
