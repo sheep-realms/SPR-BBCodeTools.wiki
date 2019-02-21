@@ -1,13 +1,13 @@
 
 * （主）
 ** <nowiki><</nowiki>''标签页序号''<nowiki>></nowiki>
+** [[Page:Mainpage|Mainpage]]
 * [[Page:Code|Code]]
 ** code
 ** i ''(仅限带参数"s")''
 ** hide
 ** quote
 ** url
-* [[Page:Mainpage|Mainpage]]
 * [[Page:Special|Special]]
 ** format_brush
 * [[Page:Template|Template]]
