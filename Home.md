@@ -1,1 +1,2 @@
-Welcome to the SPR-BBCodeTools wiki!
+[[Help:帮助手册]]
+[[Help:技术手册]]
