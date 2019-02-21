@@ -4,8 +4,8 @@
 ** [[Page:Mainpage|Mainpage]]
 * [[Page:Code|Code]]
 ** code
-** i ''(仅限带参数"s")''
 ** hide
+** i ''(仅限带参数"s")''
 ** quote
 ** url
 * [[Page:Special|Special]]
