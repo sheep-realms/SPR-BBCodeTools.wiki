@@ -7,6 +7,10 @@
 ** 第一参数格式编辑基本成型。
 ** 暂时无法输入天数参数。
 
+===页面===
+* 新增页面：代码：hide([[Page:Code:hide|<code>Code:hide</code>]])
+** 用于编辑hide代码的第一参数。
+
 ===操作===
 * 新增编辑器代码按钮拽托操作
-** 目前可将img拖入url以插入模板“带链接的图片”(<code>img_url</code>)。
+** 目前可将img拖入url以插入模板：带链接的图片([[Page:Template:img_url|<code>Template:img_url</code>]])。
