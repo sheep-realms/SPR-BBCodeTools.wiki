@@ -1,5 +1,4 @@
 
 * (主)
-** 主要的编辑页面
 * [[Page:Code|Code]]
-** 用于输入带文本格式的代码参数的页面
+* [[Page:Special|Special]]
