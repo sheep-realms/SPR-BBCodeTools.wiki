@@ -1,1 +1,3 @@
-TEST
+欢迎使用SPR-BBCodeTools！这款软件可以帮助您更便捷地在使用BBCode的论坛中发帖，目前支持使用Discuz!论坛的代码。
+
+==快速入门==
