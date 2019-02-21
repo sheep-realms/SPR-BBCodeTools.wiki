@@ -8,3 +8,4 @@
 * [[Page:Special|Special]]
 ** format_brush
 * [[Page:Template|Template]]
+** img_url
