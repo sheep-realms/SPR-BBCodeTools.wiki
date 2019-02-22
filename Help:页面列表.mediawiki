@@ -5,7 +5,7 @@
 * [[Page:Code|Code]]
 ** [[Page:Code:code|code]]
 ** [[Page:Code:hide|hide]]
-** [[Page:Code:i|i]] ''(仅限带参数"s")''
+** [[Page:Code:i|i]] <ref>仅限带参数"s"</ref>
 ** [[Page:Code:quote|quote]]
 ** [[Page:Code:url|url]]
 * [[Page:Special|Special]]
@@ -13,3 +13,6 @@
 * [[Page:Template|Template]]
 ** [[Page:Template:img_url|img_url]]
 ** [[Page:Template:table_x2|table_x2]]
+
+==注释与外部链接==
+<references/>
