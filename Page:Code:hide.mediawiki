@@ -12,5 +12,7 @@
 : 允许自定义BBCode：是
 
 : 允许高级BBCode：是
-:: hide：否<br />
+<br />
+:: hide：否
+
 :: 默认值：是
