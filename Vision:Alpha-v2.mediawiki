@@ -12,6 +12,7 @@ Alpha v2是一个即将到来的更新。
 * 调整了拽托操作的触发方式，新增字符串型变量[[Variable:MouseStart|MouseStart]]、[[Variable:MouseStop|MouseStop]]。
 ** 原本用于实现拽托操作的字符串型变量[[Variable:MouseSave|MouseSave]]弃用。
 * 新增函数[[Function:ColorReset|ColorReset]]，用于重置可拽托按钮的背景色。
+* 新增字符串型变量[[Variable:PageData|PageData]]。
 
 ==更改==
 * 重新调整了TAB键顺序。
