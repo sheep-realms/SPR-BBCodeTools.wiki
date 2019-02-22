@@ -22,7 +22,7 @@
 ** 目前可将img拖入url以插入模板：带链接的图片([[Page:Template:img_url|<code>Template:img_url</code>]])。
 
 ==更改==
-* 插入图片(img)按钮现在将会使用统一的参数填写方式而不是InputBox。
+* 插入图片(img)按钮现在将会使用统一的参数填写方式([[File:frmInput.frm|frmInput.frm]])而不是InputBox。
 
 ==移除==
 * <s>移除了Herobrine</s>
