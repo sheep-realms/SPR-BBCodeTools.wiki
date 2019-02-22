@@ -1,3 +1,14 @@
 [[Vision:Alpha v1|< Alpha v1]]  ||  [[Vision:Alpha v3|Alpha v3 >]]  |  [[Vision:Beta 0.1|Beta 0.1 >>]]
 ----
 Alpha v2是一个即将到来的更新。
+
+==计划新增==
+* 新增color代码
+* 新增颜色选择器
+** 包括HTML颜色名、RGB调色板
+* 新增size代码
+* 新增字号选择器
+** 可使用px参数，可取1~99的值
+
+==计划更改==
+* 修改[[Function:BBCode]]，分离出直接插入文本的函数。
