@@ -4,3 +4,7 @@
 ----
 [[Log:Update|更新日志]]<br />
 [[Log:BUG|漏洞日志]]
+----
+最新版本：[[Vision:Alpha v1|Alpha v1]]
+最新计划：[[Vision:Alpha v2|Alpha v2]]
+代码版本：史前
