@@ -1,0 +1,1 @@
+'''MouseSave'''是一项用于实现编辑器按钮拽托操作的临时存储数据的字符串型变量，现已被[[Variable:MouseStart|MouseStart]]和[[Variable:MouseStop|MouseStop]]取代。
