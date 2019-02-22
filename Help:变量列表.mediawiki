@@ -1,4 +1,4 @@
-==Module1.bas==
+==[[File:Module1.bas|Module.bas]]==
 ===组1===
 * [[Variable:Page|Page]]
 * [[Variable:PageMode|PageMode]]
@@ -10,3 +10,6 @@
 * [[Variable:BBInputV|BBInputV]]
 ===组3===
 * [[Variable:txtSave|txtSave]]
+
+==[[File:Form1.frm|Form1.frm]]==
+* [[Variable:RButton|RButton]]
