@@ -1,1 +1,9 @@
 ==Module1.bas==
+* [[Variable:Page|Page]]
+* [[Variable:PageMode|PageMode]]
+* [[Variable:TopMode|TopMode]]
+
+* [[Variable:BBInputMode|BBInputMode]]
+* [[Variable:BBInputC|BBInputC]]
+* [[Variable:BBInputL|BBInputL]]
+* [[Variable:BBInputV|BBInputV]]
