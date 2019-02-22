@@ -3,13 +3,13 @@
 ** <nowiki><</nowiki>''标签页序号''<nowiki>></nowiki>
 ** [[Page:Mainpage|Mainpage]]
 * [[Page:Code|Code]]
-** code
-** hide
-** i ''(仅限带参数"s")''
-** quote
-** url
+** [[Page:Code:code|code]]
+** [[Page:Code:hide|hide]]
+** [[Page:Code:i|i]] ''(仅限带参数"s")''
+** [[Page:Code:quote|quote]]
+** [[Page:Code:url|url]]
 * [[Page:Special|Special]]
-** format_brush
+** [[Page:Special:format_brush|format_brush]]
 * [[Page:Template|Template]]
-** img_url
-** table_x2
+** [[Page:Template:img_url|img_url]]
+** [[Page:Template:table_x2|table_x2]]
