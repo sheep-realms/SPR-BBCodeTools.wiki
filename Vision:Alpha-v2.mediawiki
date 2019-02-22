@@ -12,3 +12,4 @@ Alpha v2是一个即将到来的更新。
 
 ==计划更改==
 * 修改[[Function:BBCode]]，分离出直接插入文本的函数。
+* 分割页面，增加[[Variable:PageData]]。
