@@ -1,0 +1,4 @@
+'''MouseStop'''是一项用于实现拽托操作的存储拽托终点的字符串型变量。
+
+==另见==
+[[Variable:MouseStart]]
