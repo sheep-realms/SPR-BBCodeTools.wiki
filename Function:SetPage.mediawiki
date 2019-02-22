@@ -8,8 +8,11 @@
 
 ==变量列表==
 ===外部变量===
-* Page
+* [[Variable:Page|Page]]
 
 ===内部变量===
 * Value
 * Values
+
+==另见==
+* [[Function:BackPage]]
