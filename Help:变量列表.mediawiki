@@ -1,4 +1,4 @@
-==[[File:Module1.bas|Module.bas]]==
+==Module1.bas <nowiki>[</nowiki>[[File:Module1.bas|详情]]]==
 ===组1===
 * [[Variable:Page|Page]]
 * [[Variable:PageMode|PageMode]]
@@ -11,5 +11,5 @@
 ===组3===
 * [[Variable:txtSave|txtSave]]
 
-==[[File:Form1.frm|Form1.frm]]==
+==Form1.frm <nowiki>[</nowiki>[[File:Form1.frm|详情]]]==
 * [[Variable:RButton|RButton]]
