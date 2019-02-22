@@ -1,4 +1,4 @@
-* '''BUG-3''' 单击img按钮会调用[[Template:img_url]]。
+* '''BUG-3''' 单击img按钮会调用[[Page:Template:img_url]]。
 ** 发现日期：2019-02-22
 * '''BUG-2''' [[Page:Code:hide]]操作界面不完善。
 ** 发现日期：2019-02-21
