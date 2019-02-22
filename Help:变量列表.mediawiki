@@ -1,8 +1,9 @@
 ==Module1.bas==
+===组1===
 * [[Variable:Page|Page]]
 * [[Variable:PageMode|PageMode]]
 * [[Variable:TopMode|TopMode]]
-
+===组2===
 * [[Variable:BBInputMode|BBInputMode]]
 * [[Variable:BBInputC|BBInputC]]
 * [[Variable:BBInputL|BBInputL]]
