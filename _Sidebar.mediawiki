@@ -5,8 +5,8 @@
 [[Log:Update|更新日志]]<br />
 [[Log:BUG|漏洞日志]]
 ----
-最新版本：[[Vision:Alpha v1|Alpha v1]]<br />
-计划版本：[[Vision:Alpha v2|Alpha v2]]<br />
+最新版本：[[Vision:Alpha v2|Alpha v2]]<br />
+计划版本：[[Vision:Alpha v3|Alpha v3]]<br />
 代码版本：史前
 ----
 暂无公告。
