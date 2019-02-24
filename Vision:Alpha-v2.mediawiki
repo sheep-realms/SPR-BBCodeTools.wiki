@@ -11,6 +11,8 @@ Alpha v2是一个即将到来的更新。
 
 ==代码==
 * 新增align、color、list、p编辑器代码。
+** 普通点击list将会插入无序列表，左右键点击将会插入有序列表。 
+** 点击list时如果光标的下一行中有：<code>[/list]</code>则会继续插入列表。
 
 ==功能==
 * 新增高级模式。
@@ -24,6 +26,7 @@ Alpha v2是一个即将到来的更新。
 ** 原本用于实现拽托操作的字符串型变量[[Variable:MouseSave|MouseSave]]弃用。
 * 新增函数[[Function:ColorReset|ColorReset]]，用于重置可拽托按钮的背景色。
 * 新增字符串型变量[[Variable:PageData|PageData]]。
+* 新增函数[[Function:BBCodeList|BBCodeList]]，用于输出list代码。
 
 ==更改==
 * 重新调整了TAB键顺序。
