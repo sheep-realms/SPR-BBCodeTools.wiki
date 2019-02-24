@@ -1,6 +1,6 @@
 [[Vision:Alpha v1|< Alpha v1]]  ||  [[Vision:Alpha v3|Alpha v3 >]]  |  [[Vision:Beta 0.1|Beta 0.1 >>]]
 ----
-Alpha v2是一个即将到来的更新。
+Alpha v2是本软件的第二个未公开测试的更新。
 
 ==新增==
 ===界面===
@@ -10,7 +10,7 @@ Alpha v2是一个即将到来的更新。
 * color按钮下方可显示当前选择的前景色。
 
 ==代码==
-* 新增align、color、list、p编辑器代码。
+* 新增align、color、list编辑器代码。
 ** 普通点击list将会插入无序列表，左右键点击将会插入有序列表。 
 ** 点击list时如果光标的下一行中有：<code>[/list]</code>则会继续插入列表。
 
@@ -43,10 +43,10 @@ Alpha v2是一个即将到来的更新。
 * 修复了填写参数时无论是否按下了确认键，关闭窗口一定会输出命令的漏洞。
 
 ==计划新增==
-* 新增size代码
-* 新增字号选择器
-** 可使用px参数，可取1~99的值
+* <s>新增size代码。</s>
+* <s>新增字号选择器。</s>
+** <s>可使用px参数，可取1~99的值。</s>
 
 ==计划更改==
-* 修改[[Function:BBCode]]，分离出直接插入文本的函数。
-* 分割页面，增加[[Variable:PageData]]。
+* <s>修改[[Function:BBCode]]，分离出直接插入文本的函数。</s>
+* <s>分割页面，增加[[Variable:PageData]]。</s>
