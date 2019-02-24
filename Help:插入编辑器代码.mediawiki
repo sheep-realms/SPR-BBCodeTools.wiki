@@ -12,7 +12,10 @@ SPR-BBCodeTools的宗旨是更快地输入代码，因此本软件在代码插�
 ==拽拖操作==
 一些代码常常被组合使用，然而输入可能不太方便。为了解决这个问题，本软件有一些拽拖操作可以使用。
 
+===颜色的使用===
+* 按住按钮<code>前景色/背景色(color/backcolor)</code>将会在按钮左右两侧显示<code>背景色(backcolor)</code>按钮和<code>前景色(color)</code>，拽托到对应的按钮上即可快速插入代码。如果拽托到<code>前景色(color)</code>(位于右侧)按钮上将会插入color代码，反之插入backcolor代码，插入什么颜色取决于上一个颜色设置。
+
 ===带超链接的图片===
-按住按钮 插入图片(img) ，拽拖至按钮 超链接(url) ，即可输入以下内容：
+按住按钮<code>插入图片(img)</code>，拽拖至按钮<code>超链接(url)</code>，即可输入以下内容：
  [url=网页链接][img]图片链接[/img][/url]
 另见：[[Page:Template:img_url]]
