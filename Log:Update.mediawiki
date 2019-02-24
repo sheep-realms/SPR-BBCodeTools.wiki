@@ -1,5 +1,6 @@
 
 ==Alpha==
 Alpha版是本软件的未公开测试版，其内部版本号一律为0.0.0.1，因此没有实际的版本号。
-* [[Vision:Alpha v2|Alpha v2]]<sup>''[即将到来]''</sup>
+* [[Vision:Alpha v3|Alpha v3]]<sup>''[即将到来]''</sup>
+* [[Vision:Alpha v2|Alpha v2]]
 * [[Vision:Alpha v1|Alpha v1]]
