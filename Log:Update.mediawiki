@@ -1,6 +1,9 @@
+==Beta==
+Beta版是本软件的未公开测试版，可能存在一些未知的漏洞，请不要过度依赖。
+* [[Vision:Beta 0.2|Beta 0.2]]<sup>''[即将到来]''</sup>
+* [[Vision:Beta 0.1|Beta 0.1]]
 
 ==Alpha==
 Alpha版是本软件的未公开测试版，其内部版本号一律为0.0.0.1，因此没有实际的版本号。
-* [[Vision:Alpha v3|Alpha v3]]<sup>''[即将到来]''</sup>
 * [[Vision:Alpha v2|Alpha v2]]
 * [[Vision:Alpha v1|Alpha v1]]
