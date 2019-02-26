@@ -1,6 +1,14 @@
 '''Special:configuration'''是一个配置文件特殊页面。
 
-==配置文件路径==
+==文件路径==
 总目录：<code>../configuration/</code>
 * <code>../bbcode/</code> - 存储自定义代码配置
 * <code>../system/</code> - 存储本体配置
+
+==内容格式==
+===bbcode===
+ ##bbcode##
+ ##type##default
+ ##1##主要参数
+ ##2##附加参数1
+ ##3##附加参数2
