@@ -9,6 +9,7 @@
 ** [[Page:Code:quote|quote]]
 ** [[Page:Code:url|url]]
 * [[Page:Special|Special]]
+** [[Page:Special:configuration|configuration]]
 ** [[Page:Special:format_brush|format_brush]]
 * [[Page:Template|Template]]
 ** [[Page:Template:img_url|img_url]]
