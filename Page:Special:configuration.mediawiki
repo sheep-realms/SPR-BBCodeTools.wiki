@@ -6,22 +6,30 @@
 * <code>../system/</code> - 存储本体配置
 
 ==内容格式==
+===system===
+ ###spr:system###
+ ##id##spr_bbcode_tools
+ ##vision##版本号
+ ##type##index
+ 
+ ##test##
+
 ===bbcode===
 论坛分类配置文件:
- ##spr:bbs##
+ ###spr:bbs###
  ##type##dedault
  ##id##名字空间
  ##name##显示名称
  ##url##URL地址(可选)
 
 自定义编辑器代码配置文件:
- ##spr:bbcode##
+ ###spr:bbcode###
  ##type##default
  ##1##主要参数
  ##2##附加参数1
  ##3##附加参数2
 
- ##spr:bbcode##
+ ###spr:bbcode###
  ##type##discuz
  ##1##参数1
  ##2##参数2
