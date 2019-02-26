@@ -11,7 +11,7 @@
  ##id##spr_bbcode_tools
  ##vision##版本号
  ##type##index
- 
+ '
  ##test##
 
 ===bbcode===
