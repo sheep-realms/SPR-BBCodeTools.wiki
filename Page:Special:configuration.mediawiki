@@ -7,8 +7,14 @@
 
 ==内容格式==
 ===bbcode===
- ##bbcode##
+ ##spr:bbcode##
  ##type##default
  ##1##主要参数
  ##2##附加参数1
  ##3##附加参数2
+
+ ##spr:bbcode##
+ ##type##discuz
+ ##1##参数1
+ ##2##参数2
+ ##3##参数3
