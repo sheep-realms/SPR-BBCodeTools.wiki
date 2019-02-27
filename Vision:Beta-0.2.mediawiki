@@ -7,7 +7,7 @@
 * 新增格式刷([[Page:Special:format_brush|<code>Special:format_brush</code>]])。
 
 ===结构===
-* 新增文件结构，所有数据被存储在<code>\data</code>中。
+* 新增文件结构，所有数据被存储在<code>\data</code>中。需要注意的是，这个文件结构只能通过安装器创建。
 ** 以下是data文件夹中的文件树：
 ** <code>\saves</code>
 *** 这里的文件属于存档文件。
