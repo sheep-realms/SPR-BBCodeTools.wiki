@@ -9,18 +9,18 @@
 ===结构===
 * 新增文件结构，所有数据被存储在<code>\data</code>中。需要注意的是，这个文件结构只能通过安装器创建。
 ** 以下是data文件夹中的文件树：
-** <code>\saves</code>
-*** 这里的文件属于存档文件。
-** <code>\special</code>
-*** <code>\configuration</code>
-**** <code>\code</code>
-***** 这里的文件属于资源文件，可通过安装资源包扩充。
-**** <code>\index.txt</code>
+** <code>\saves</code> - '''存档'''
+*** ''这里的文件属于存档文件。''
+** <code>\special</code> - '''特殊页面'''
+*** <code>\configuration</code> - '''配置文件'''
+**** <code>\code</code> - '''代码'''
+***** ''这里的文件属于资源文件，可通过安装资源包扩充。''
+**** <code>\index.txt</code> - 总配置信息
 *** <code>\format_brush.txt</code>
-** <code>\template</code>
-*** <code>\img_url.txt</code>
-*** 这里的文件属于资源文件，可通过安装资源包扩充。
-** <code>\mainpage.txt</code>
+** <code>\template</code> - '''模板'''
+*** <code>\img_url.txt</code> - 模板:带链接图片
+*** ''这里的文件属于资源文件，可通过安装资源包扩充。''
+** <code>\mainpage.txt</code> - 欢迎页
 
 ==更改==
 * 分割了页面数据，[[Variable:PageData|PageData]]现在开始启用
