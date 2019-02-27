@@ -25,3 +25,9 @@
 ==更改==
 * 分割了页面数据，[[Variable:PageData|PageData]]现在开始启用
 * 完善了[[Page:Code|Code]]页面。
+
+==计划新增==
+* 新增格式刷参数。
+** <code>__SPR:TEXT_LCASE__</code> - 转换为小写字母
+** <code>__SPR:TEXT_UCASE__</code> - 转换为大写字母
+** <code>__SPR:TEXT_TURN__</code> - 前后翻转
