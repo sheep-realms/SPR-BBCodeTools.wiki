@@ -6,6 +6,9 @@
 ===功能===
 * 新增格式刷([[Page:Special:format_brush|<code>Special:format_brush</code>]])。
 
+===结构===
+* 新增文件结构，所有数据被存储在<code>..\data</code>中。
+
 ==更改==
 * 分割了页面数据，[[Variable:PageData|PageData]]现在开始启用
 * 完善了[[Page:Code|Code]]页面。
