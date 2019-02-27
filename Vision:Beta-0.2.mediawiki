@@ -1,3 +1,11 @@
 [[Vision:Beta 0.2|<< Beta 0.2]] || [[Vision:Beta 0.3|Beta 0.3 >>]]
 ----
 '''Beta 0.2'''是本软件计划中的一个即将到来的更新。
+
+==新增==
+===功能===
+* 新增格式刷([[Page:Special:format_brush|<code>Special:format_brush</code>]])。
+
+==更改==
+* 分割了页面数据，PageData现在开始启用
+* 完善了[[Page:Code|Code]]页面。
