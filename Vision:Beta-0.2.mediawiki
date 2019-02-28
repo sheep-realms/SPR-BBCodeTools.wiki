@@ -17,7 +17,7 @@
 **** <code>\code</code> - '''代码'''
 ***** ''这里的文件属于资源文件，可通过安装资源包扩充。''
 **** <code>\index.txt</code> - 总配置信息
-*** <code>\format_brush.txt</code>
+*** <code>\format_brush.txt</code> - 格式刷
 ** <code>\template</code> - '''模板'''
 *** <code>\img_url.txt</code> - 模板:带链接图片
 *** ''这里的文件属于资源文件，可通过安装资源包扩充。''
