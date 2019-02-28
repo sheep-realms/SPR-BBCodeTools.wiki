@@ -44,3 +44,4 @@
 ** <code>__SPR:TEXT_LCASE__</code> - 转换为小写字母
 ** <code>__SPR:TEXT_UCASE__</code> - 转换为大写字母
 ** <code>__SPR:TEXT_TURN__</code> - 前后翻转
+* 新增size、backcolor等编辑器代码。
