@@ -6,6 +6,8 @@
 ===功能===
 * 新增格式刷([[Page:Special:format_brush|<code>Special:format_brush</code>]])。
 ** 另见：[[Help:使用格式刷]]
+* 新增标签页文本保存。
+** 将会被保存在<code>\data\saves\<标签页>.txt</code>中。
 
 ===结构===
 * 新增文件结构，所有数据被存储在<code>\data</code>中。需要注意的是，这个文件结构只能通过安装器创建。
