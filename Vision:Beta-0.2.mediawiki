@@ -12,6 +12,7 @@
 ** 可通过菜单栏的 文件>保存 手动保存。
 * 双击标签页可以输入数字以跳页。
 ** 在其他功能性页面中无法使用此功能。
+* 新增backcolor、page代码。
 
 ===结构===
 * 新增文件结构，所有数据被存储在<code>\data</code>中。需要注意的是，这个文件结构只能通过安装器创建。
@@ -50,4 +51,4 @@
 ** <code>__SPR:TEXT_LCASE__</code> - 转换为小写字母
 ** <code>__SPR:TEXT_UCASE__</code> - 转换为大写字母
 ** <code>__SPR:TEXT_TURN__</code> - 前后翻转
-* 新增size、backcolor等编辑器代码。
+* 新增size等编辑器代码。
