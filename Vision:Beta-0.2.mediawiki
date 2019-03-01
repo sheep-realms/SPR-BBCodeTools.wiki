@@ -28,6 +28,11 @@
 *** <code>\img_url.txt</code> - 模板:带链接图片
 *** ''这里的文件属于资源文件，可通过安装资源包扩充。''
 ** <code>\mainpage.txt</code> - 欢迎页
+* 更改了小尾巴机制，使其可编辑。
+** 存放于：
+*** <code>\data\template\tail_1.txt</code>
+*** <code>\data\template\tail_2.txt</code>
+*** <code>\data\template\tail_3.txt</code>
 
 ==更改==
 * 分割了页面数据，[[Variable:PageData|PageData]]现在开始启用
