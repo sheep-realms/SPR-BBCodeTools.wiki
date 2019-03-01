@@ -36,6 +36,9 @@
 *** <code>\data\template\tail_2.txt</code>
 *** <code>\data\template\tail_3.txt</code>
 
+===技术性信息===
+* 新增文件操作模块([[File:mdlFile.bas|mdlFile.bas]])
+
 ==更改==
 * 分割了页面数据，[[Variable:PageData|PageData]]现在开始启用
 * 完善了[[Page:Code|Code]]页面。
