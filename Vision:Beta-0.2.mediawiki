@@ -37,6 +37,7 @@
 *** <code>\data\template\tail_1.txt</code>
 *** <code>\data\template\tail_2.txt</code>
 *** <code>\data\template\tail_3.txt</code>
+** 小尾巴标题为对应的文件名后加上“_title”。
 
 ===技术性信息===
 * 新增文件操作模块([[File:mdlFile.bas|<code>mdlFile.bas</code>]])。
