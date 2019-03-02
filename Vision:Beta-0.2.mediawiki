@@ -14,6 +14,8 @@
 ** 在其他功能性页面中无法使用此功能。
 * 新增backcolor、page代码。
 * 新增字号选择器。
+* 新增帮助菜单，链接至本Wiki。
+* 新增关于，可查看作者信息、软件信息和即时变量数据。
 
 ===结构===
 * 新增文件结构，所有数据被存储在<code>\data</code>中。需要注意的是，这个文件结构只能通过安装器创建。
@@ -38,6 +40,7 @@
 
 ===技术性信息===
 * 新增文件操作模块([[File:mdlFile.bas|<code>mdlFile.bas</code>]])。
+* 引入了一个信息框模块([[File:mdlInfo.bas|<code>mdlInfo.bas</code>]])，取自作者的其它作品。
 
 ==更改==
 * 分割了页面数据，[[Variable:PageData|PageData]]现在开始启用
