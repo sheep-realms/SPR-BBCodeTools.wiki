@@ -52,6 +52,7 @@
 ===技术性信息===
 * 新增文件操作模块([[File:mdlFile.bas|<code>mdlFile.bas</code>]])。
 * 引入了一个信息框模块([[File:mdlInfo.bas|<code>mdlInfo.bas</code>]])，取自作者的其它作品。
+* 懒癌犯了，歇会儿先，等会儿再写。
 
 ==更改==
 * 分割了页面数据，[[Variable:PageData|PageData]]现在开始启用
