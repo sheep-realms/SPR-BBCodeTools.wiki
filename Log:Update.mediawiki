@@ -1,5 +1,5 @@
 ==Beta==
-Beta版是本软件的未公开测试版，可能存在一些未知的漏洞，请不要过度依赖。
+Beta版是本软件的公开测试版，可能存在一些未知的漏洞，请不要过度依赖。
 * [[Vision:Beta 0.3|Beta 0.3]]<sup>''[即将到来]''</sup>
 * [[Vision:Beta 0.2|Beta 0.2]]
 * [[Vision:Beta 0.1|Beta 0.1]]
