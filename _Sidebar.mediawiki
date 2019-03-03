@@ -5,8 +5,8 @@
 [[Log:Update|更新日志]]<br />
 [[Log:BUG|漏洞日志]]
 ----
-最新版本：[[Vision:Beta 0.1|Beta 0.1]]<br />
-计划版本：[[Vision:Beta 0.2|Beta 0.2]]<br />
+最新版本：[[Vision:Beta 0.2|Beta 0.2]]<br />
+计划版本：[[Vision:Beta 0.3|Beta 0.3]]<br />
 代码版本：[[Vision:Beta 0.1|Beta 0.1]]
 ----
 暂无公告。
