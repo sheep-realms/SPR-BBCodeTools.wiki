@@ -1,11 +1,12 @@
 [[Vision:Beta 0.2|<< Beta 0.2]] || [[Vision:Beta 0.3|Beta 0.3 >>]]
 ----
-'''Beta 0.2'''是本软件计划中的一个即将到来的更新，内部版本号为0.2.0。
+'''Beta 0.2'''是本软件的一个重大更新，内部版本号为0.2.0。此次更新完善了软件的使用流程，不过一些细节上问题有待完善。
 
 ==新增==
 ===功能===
 * 新增格式刷([[Page:Special:format_brush|<code>Special:format_brush</code>]])。
 ** 另见：[[Help:使用格式刷]]
+** 新增格式刷参数：转大写、转小写、翻转，可在编辑格式刷时在 工具>格式刷工具 中插入。
 * 新增标签页文本保存。
 ** 将会被保存在<code>\data\saves\<标签页>.txt</code>中。
 ** 空的标签页将会删除存档。
@@ -16,9 +17,14 @@
 * 新增字号选择器。
 * 新增帮助菜单，链接至本Wiki。
 * 新增关于，可查看作者信息、软件信息和即时变量数据。
+* 新增函数菜单，可以借助函数修改文本。
+** 可用的函数有：
+*** Asc、Chr、Cint、Fix、Hex、Int、Oct
+*** Abs、Atn、Cos、Exp、Log、Sgn、Sin、Sqr、Tan
+*** Len、LenB、LCase、UCase、StrReverse
 
 ===结构===
-* 新增文件结构，所有数据被存储在<code>\data</code>中。需要注意的是，这个文件结构只能通过安装器创建。
+* 新增文件结构，所有数据被存储在<code>\data</code>中。需要注意的是，这个文件结构只能通过安装器(现已内置)创建。
 ** 以下是data文件夹中的文件树：
 ** <code>\saves</code> - '''存档'''
 *** ''这里的文件属于存档文件。''
@@ -38,6 +44,10 @@
 *** <code>\data\template\tail_2.txt</code>
 *** <code>\data\template\tail_3.txt</code>
 ** 小尾巴标题为对应的文件名后加上“_title”。
+** 然而最终作者还是决定在下一个版本完善小尾巴。
+
+==调试==
+* 新增“调试”菜单，用于测试，将在后续版本删除。
 
 ===技术性信息===
 * 新增文件操作模块([[File:mdlFile.bas|<code>mdlFile.bas</code>]])。
@@ -53,8 +63,4 @@
 * 现在退出程序时如果用户先前有编辑操作且未保存，将会提示是否保存。
 
 ==计划新增==
-* 新增格式刷参数。
-** <code>__SPR:TEXT_LCASE__</code> - 转换为小写字母
-** <code>__SPR:TEXT_UCASE__</code> - 转换为大写字母
-** <code>__SPR:TEXT_TURN__</code> - 前后翻转
-* 新增size等编辑器代码。
+* <s>新增size等编辑器代码。</s>
