@@ -8,12 +8,23 @@
 * 新增状态开关。
 ** <code>__SPR:_NOFB__</code> - 关闭以下所有替换符的识别。(最高优先级)
 ** <code>__SPR:_ONLYTEXT__</code> - 仅识别__SPR:TEXT__替换符。(次高优先级)
+** <code>__SPR:_DOPAR__</code> - 开启参数识别。
+*** 同时关闭对__SPR:TEXT__的识别。
 
 * 新增辅助替换符。
 ** <code>__SPR:/44__</code> - 替换为英文逗号。
 ** <code>__SPR:/NOBR__</code> - 清除其后的回车。
 *** 如果其后方没有回车，该替换符将原封不动。
 ** <code>__SPR:/BR__</code> - 替换为回车。
+
+* 新增一般替换符。
+** 参数型替换符。
+*** <code>__SPR:PAR_1__</code>
+*** <code>__SPR:PAR_2__</code>
+*** <code>__SPR:PAR_3__</code>
+*** <code>__SPR:PAR_4__</code>
+*** <code>__SPR:PAR_5__</code>
+*** <code>__SPR:PAR_6__</code>
 
 ====调色板====
 * 新增HTML颜色名。
