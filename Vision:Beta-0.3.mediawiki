@@ -33,7 +33,6 @@
 ** <code>__SPR:_NOFB__</code> - 关闭以下所有替换符的识别。(最高优先级)
 ** <code>__SPR:_ONLYTEXT__</code> - 仅识别__SPR:TEXT__替换符。(次高优先级)
 ** <code>__SPR:_DOPAR__</code> - 开启参数识别。
-*** 同时关闭对__SPR:TEXT__的识别。
 
 * 新增辅助替换符。
 ** <code>__SPR:/44__</code> - 替换为英文逗号。
