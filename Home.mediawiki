@@ -15,7 +15,7 @@
 |-
 |
 |-
-|'''姊妹项目'''
+|'''姊妹项目''' (以下链接将会跨Wiki)
 |-
 |'''SPR-BBCodeTools'''<br />
 [https://github.com/sheep-realms/SPR-MediaWikiTools/wiki SPR-MediaWikiTools]
