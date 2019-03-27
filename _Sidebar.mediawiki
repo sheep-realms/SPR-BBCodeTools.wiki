@@ -12,3 +12,7 @@
 '''[重大更新] Beta 0.2现已发布！'''
 : 软件主体基本完善。<br /> -- 2019-03-05
 [[[Wiki:公告板|查看所有公告]]]
+----
+'''个人主页'''<br />
+[https://afdian.net/@sheep_realms 爱发电>>]<br />
+[https://zh.moegirl.org/User:Sheep-realms 萌娘百科>>]
