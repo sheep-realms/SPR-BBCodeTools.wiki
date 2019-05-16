@@ -1,3 +1,3 @@
- LinkTopic = "SPR-BBCodeTools|frm"
+ LinkTopic = "SPR-TextTools|frm"
  LinkTimeout = 50
  LinItem = "frm"
