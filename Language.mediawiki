@@ -25,7 +25,7 @@ SPR-BBCodeTools内置多种语言，但部分语言需要额外下载。以下�
 ==语言包格式 ''Language package format''==
 ===命名 ''Name''===
 语言包使用[https://baike.baidu.com/item/ISO%20639-1 ISO 639]语言代码和[https://baike.baidu.com/item/ISO%203166-1 ISO 3166-1]国家代码来命名，例如<code>zh_CN</code>。<br />
-''Language packages are named using [https://en.wikipedia.org/wiki/ISO%20369-1 ISO 639] language code and [https://en.wikipedia.org/wiki/ISO%203166-1 ISO 3166-1] country code, such as <code>en_US</code>.''
+''Language packages are named using [https://en.wikipedia.org/wiki/ISO_369-1 ISO 639] language code and [https://en.wikipedia.org/wiki/ISO_3166-1 ISO 3166-1] country code, such as <code>en_US</code>.''
 
 语言文件使用ANSI编码的TXT文件。<br />
 ''Language files are TXT files encoded by ANSI.''
