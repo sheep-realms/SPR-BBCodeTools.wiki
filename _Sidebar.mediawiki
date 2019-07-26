@@ -4,7 +4,6 @@
 ----
 [[Log:Update|更新日志]]<br />
 [[Log:BUG|漏洞日志]]<br />
-[[Language|可支持的语言<br />Supportable languages]]
 ----
 最新版本：[[Vision:Beta 0.2|Beta 0.2]]<br />
 计划版本：[[Vision:Beta 0.3|Beta 0.3]]<br />
@@ -13,6 +12,8 @@
 '''鸽子的一封信'''
 : 非常抱歉咕了那么久，我最近正在做beta 0.3的最后的完善工作，不久之后应该能够完成。<br /> -- 2019-07-09
 [[[Wiki:公告板|查看所有公告]]]
+----
+[[Language|可支持的语言<br />Supportable languages]]
 ----
 '''个人主页'''<br />
 [https://afdian.net/@sheep_realms 爱发电>>]<br />
