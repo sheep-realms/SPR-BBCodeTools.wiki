@@ -23,3 +23,24 @@ SPR-BBCodeTools内置多种语言，但部分语言需要额外下载。以下�
 ===命名 ''Name''===
 语言包使用[https://baike.baidu.com/item/ISO%20639-1 ISO 639]语言代码和[https://baike.baidu.com/item/ISO%203166-1 ISO 3166-1]国家代码来命名，例如<code>zh_CN</code>。<br />
 ''Language packages are named using [https://en.wikipedia.org/wiki/ISO%20369-1 ISO 639] language code and [https://en.wikipedia.org/wiki/ISO%203166-1 ISO 3166-1] country code, such as <code>en_US</code>.''
+
+语言文件使用ANSI编码的TXT文件。<br />
+''Language files are TXT files encoded by ANSI.''
+
+===格式 ''Format''===
+语言包内容的基本格式为：<br />
+''The basic format of language package content is as follows:''
+
+ 项目==文本
+ item==text
+
+====头部 ''Head''====
+语言包头部需要声明语言代码、语言名称（与国家）、说明、作者、版本和主版本。这些内容必须放置在顶部，因为软件在扫描语言列表时会对语言包顶部的内容进行预加载，如果不放置在顶部将会导致软件无法扫描到语言包信息。<br />
+''Language package headers need to declare language code, language name (with country), description, author, version and main version. These contents must be placed at the top, because the software pre-loads the contents at the top of the language package when scanning the language list. If not placed at the top, the software will not be able to scan the language package information.''
+
+ lang.code==语言代码
+ lang.name==语言名称
+ lang.sign==说明
+ lang.author==作者
+ lang.vision==版本
+ lang.mainvision==主版本
