@@ -1,3 +1,6 @@
+{|
+| [[Language|中文/English]] <nowiki>|</nowiki> [[Language ja|日本語]]
+|}
 SPR-BBCodeTools内置多种语言，但部分语言需要额外下载。以下内容及语言包翻译并不100%正确。<br />
 ''SPR-BBCodeTools built-in multi-language, but some languages need additional download. The following contents and translation of language packages are not 100% correct.''
 
