@@ -3,7 +3,8 @@
 [[Help:技术手册|技术手册]]
 ----
 [[Log:Update|更新日志]]<br />
-[[Log:BUG|漏洞日志]]
+[[Log:BUG|漏洞日志]]<br />
+[[Language|可支持的语言<br />Supportable languages]]
 ----
 最新版本：[[Vision:Beta 0.2|Beta 0.2]]<br />
 计划版本：[[Vision:Beta 0.3|Beta 0.3]]<br />
