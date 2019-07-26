@@ -1,11 +1,18 @@
-SPR-BBCodeTools内置多种语言，但部分语言需要额外下载。
+SPR-BBCodeTools内置多种语言，但部分语言需要额外下载。以下内容及语言包翻译并不100%正确。
+
+''SPR-BBCodeTools built-in multi-language, but some languages need additional download. The following contents and translation of language packages are not 100% correct.''
 
 语言包存放于<code>\data\lang\</code>中，可以自行添加。
 
-==官方语言包==
+''Language packages are stored in <code>\data\lang\</code> , you can add it yourself.''
+
+==官方语言包 ''Official Language Pack''==
 目前已有的官方语言包如下：
+
+''The existing official language packages are as follows:''
+
 {|
-! 名称/Name !! 代码/Code !! 版本/Vision !! 主版本/MainVision !! 完整性/Integrality
+! 名称 ''Name'' !! 代码 ''Code'' !! 版本 ''Vision'' !! 主版本 ''MainVision'' !! 完整性 ''Integrality''
 |-
 | English (US) || en_US || 1.0 || Beta 3.0 || False
 |-
@@ -15,3 +22,5 @@ SPR-BBCodeTools内置多种语言，但部分语言需要额外下载。
 |-
 | 繁体中文 || zh_TW || 1.0 || Beta 3.0 || False
 |}
+
+==语言包格式 ''Language package format''==
