@@ -1,5 +1,6 @@
 * <code>\code</code> - '''作用未知'''，我也不知道为什么我整了这个文件夹
 * <code>\datapack</code> - '''数据包'''
+** <code>\hiragana_katakana.txt</code> - 假名转换表
 ** ''这里的文件属于资源文件，可通过安装资源包扩充。''
 * <code>\lang</code> - '''语言包'''
 ** ''这里的文件属于资源文件，可通过安装资源包扩充。''
@@ -9,6 +10,8 @@
 ** <code>\configuration</code> - '''配置文件'''
 *** <code>\code</code> - '''代码'''
 **** ''这里的文件属于资源文件，可通过安装资源包扩充。''
+*** <code>\color</code> - '''颜色表'''
+**** <code>\color_name.txt</code> - HTML颜色名对照表
 *** <code>\index.txt</code> - 总配置信息
 ** <code>\format_brush.txt</code> - 格式刷
 * <code>\template</code> - '''模板'''
