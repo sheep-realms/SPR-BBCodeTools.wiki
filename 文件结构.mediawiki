@@ -1,0 +1,19 @@
+* <code>\code</code> - '''作用未知'''，我也不知道为什么我整了这个文件夹
+* <code>\datapack</code> - '''数据包'''
+** ''这里的文件属于资源文件，可通过安装资源包扩充。''
+* <code>\lang</code> - '''语言包'''
+** ''这里的文件属于资源文件，可通过安装资源包扩充。''
+* <code>\saves</code> - '''存档'''
+** ''这里的文件属于存档文件。''
+* <code>\special</code> - '''特殊页面'''
+** <code>\configuration</code> - '''配置文件'''
+*** <code>\code</code> - '''代码'''
+**** ''这里的文件属于资源文件，可通过安装资源包扩充。''
+*** <code>\index.txt</code> - 总配置信息
+** <code>\format_brush.txt</code> - 格式刷
+* <code>\template</code> - '''模板'''
+** <code>\img_url.txt</code> - 模板:带链接图片
+** ''这里的文件属于资源文件，可通过安装资源包扩充。''
+* <code>\tools</code> - '''工具/插件/扩展'''
+** <code>\data</code> - '''数据'''
+* <code>\mainpage.txt</code> - 欢迎页
